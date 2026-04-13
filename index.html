@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmed Hamdalneel — Agronomist & Agricultural Engineer</title>
+    <meta name="description"
+        content="Ahmed Hamdalneel Mohamed Ahmed — Agricultural Engineer specializing in greenhouse management, hydroponics, and sustainable irrigation across Sudan and Qatar." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ── PRELOADER ── -->
+    <div id="preloader">
+        <div class="preloader-logo">A.H.</div>
+        <div class="preloader-bar-track">
+            <div class="preloader-bar-fill"></div>
+        </div>
+    </div>
+
+    <!-- ── SCROLL PROGRESS ── -->
+    <div id="scroll-progress"></div>
+
+    <!-- ── CUSTOM CURSOR ── -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- ── CANVAS BG ── -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- ── NAV ── -->
+    <nav id="nav">
+        <div class="nav-logo">A.H. Mohamed</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ── MOBILE NAV ── -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- ═══════ HERO ═══════ -->
+    <section id="hero">
+        <div class="hero-content">
+            <div class="hero-tag">Agronomist &amp; Agricultural Engineer</div>
+            <h1 class="hero-name">Ahmed<br /><em>Hamdalneel</em></h1>
+            <p class="hero-title">Greenhouse Specialist · Hydroponics · GCC Region</p>
+            <p class="hero-desc">
+                A dedicated agricultural engineer with deep expertise in greenhouse management,
+                vegetable production, and sustainable irrigation systems — cultivating excellence
+                across Sudan and the Gulf region since 2016.
+            </p>
+            <div class="hero-cta">
+                <button class="btn-primary" onclick="downloadCV()"><span>⬇ Download CV</span></button>
+                <a href="#contact" class="btn-outline">Get In Touch</a>
+            </div>
+        </div>
+
+        <!-- ── PROFILE PHOTO ── -->
+        <div class="hero-photo-wrap">
+            <div class="photo-frame">
+                <div class="photo-inner">
+                    <img src="WhatsApp Image 2026-04-12 at 16.26.44.jpeg" alt="Ahmed Hamdalneel" class="loaded" />
+                </div>
+                <div class="photo-corner tl"></div>
+                <div class="photo-corner tr"></div>
+                <div class="photo-corner bl"></div>
+                <div class="photo-corner br"></div>
+            </div>
+            <span class="photo-hint">Profile Photo</span>
+        </div>
+
+        <div class="hero-scroll-hint">
+            <span class="scroll-text">Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ── STATS BAR ── -->
+    <div class="stats-bar">
+        <div class="stat-item">
+            <div class="stat-number" data-count="9">0</div>
+            <div class="stat-label">Years of Experience</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" data-count="4">0</div>
+            <div class="stat-label">Companies Served</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" data-count="3">0</div>
+            <div class="stat-label">Crop Specialties</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" data-count="2">0</div>
+            <div class="stat-label">Countries Operated</div>
+        </div>
+    </div>
+
+    <!-- ── ABOUT ── -->
+    <section id="about">
+        <div class="reveal">
+            <div class="section-label">Who I Am</div>
+            <h2 class="section-heading">Rooted in<br /><em>Agricultural Science</em></h2>
+            <p class="about-text">
+                A results-driven Agricultural Engineer who graduated from Sennar University in 2016 and has since built
+                a career spanning greenhouse operations, vegetable production engineering, and agribusiness
+                marketing across Sudan and Qatar.
+            </p>
+            <p class="about-text">
+                Specialising in protected agriculture with hands-on expertise in tomato, cucumber, and bell pepper
+                production, hydroponic systems, and integrated pest management strategies tailored to the Gulf's
+                unique climate conditions.
+            </p>
+            <div class="about-details">
+                <div class="detail-row">
+                    <div class="detail-icon">📍</div>Madinat Alshamal, Qatar
+                </div>
+                <div class="detail-row">
+                    <div class="detail-icon">🎓</div>B.Sc. Agricultural Engineering — Sennar University (2011–2016)
+                </div>
+                <div class="detail-row">
+                    <div class="detail-icon">🌍</div>Arabic (Native) · English (Intermediate)
+                </div>
+                <div class="detail-row">
+                    <div class="detail-icon">🪪</div>Valid Qatar / GCC Driving License
+                </div>
+                <div class="detail-row">
+                    <div class="detail-icon">🗓️</div>Date of Birth: 01 January 1993 · Sudanese National
+                </div>
+            </div>
+        </div>
+        <div class="about-visual reveal">
+            <div class="about-card">
+                <div class="profile-monogram">AH</div>
+                <div class="profile-info">
+                    <p>Ahmed Hamdalneel<br />Mohamed Ahmed</p>
+                    <span>Agricultural Engineer · Sudan &amp; Qatar</span>
+                </div>
+                <div class="availability-badge">
+                    <div class="dot-pulse"></div>
+                    Available for Immediate Placement
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ EXPERIENCE ═══════ -->
+    <section id="experience">
+        <div class="exp-header-block reveal">
+            <div class="section-label" style="justify-content:center">Career Journey</div>
+            <h2 class="section-heading">Professional <em>Experience</em></h2>
+        </div>
+
+        <div class="exp-cards">
+            <!-- 1 ── Al Ghazal Farm -->
+            <div class="exp-card">
+                <div class="exp-meta">
+                    <div>
+                        <div class="exp-badge"><span class="exp-badge-dot current"></span>Current Role</div>
+                        <div class="exp-company">Al Ghazal Farm</div>
+                        <div class="exp-location">📍 Qatar</div>
+                    </div>
+                    <div class="exp-type-tag">Full-Time · On-Site</div>
+                    <div class="exp-period">January 2025<br />— Present</div>
+                </div>
+                <div class="exp-body">
+                    <div class="exp-role">Site Engineer</div>
+                    <p class="exp-summary">
+                        Leads all day-to-day operations at a multi-crop facility in Qatar, holding direct responsibility
+                        for greenhouse infrastructure, crop health, and strategic agricultural planning across tree,
+                        palm,
+                        and vegetable production zones.
+                    </p>
+                    <div class="exp-achievement">
+                        <span class="exp-achievement-icon">🏆</span>
+                        <p>Designed and implemented a <strong>comprehensive irrigation master plan</strong> integrating
+                            drip and micro-spray systems, significantly improving water-use efficiency across all
+                            production zones.</p>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Oversee full farm operations: strategy, resource allocation, and production scheduling</li>
+                        <li>Supervise end-to-end greenhouse lifecycle — site preparation, installation, commissioning,
+                            and ongoing maintenance</li>
+                        <li>Engineer and optimise irrigation and fertigation system layouts for maximum crop yield</li>
+                        <li>Manage a diverse crop portfolio: fruit trees, date palms, and fresh-market vegetables</li>
+                        <li>Lead Integrated Pest Management (IPM) programmes, reducing chemical inputs while maintaining
+                            plant health</li>
+                        <li>Coordinate and mentor field teams to uphold the highest production standards</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span class="exp-tag">Greenhouse Management</span>
+                        <span class="exp-tag">Irrigation Engineering</span>
+                        <span class="exp-tag">IPM</span>
+                        <span class="exp-tag">Palm &amp; Tree Crops</span>
+                        <span class="exp-tag">Team Leadership</span>
+                        <span class="exp-tag">Qatar Agriculture</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2 ── ABK -->
+            <div class="exp-card">
+                <div class="exp-meta">
+                    <div>
+                        <div class="exp-badge"><span class="exp-badge-dot"></span>4+ Years</div>
+                        <div class="exp-company">ABK for Special Projects</div>
+                        <div class="exp-location">📍 Qatar</div>
+                    </div>
+                    <div class="exp-type-tag">Full-Time · On-Site</div>
+                    <div class="exp-period">March 2021<br />— December 2025</div>
+                </div>
+                <div class="exp-body">
+                    <div class="exp-role">Agricultural Engineer — Production &amp; Marketing</div>
+                    <p class="exp-summary">
+                        Held a dual-function role bridging technical greenhouse production and commercial agribusiness
+                        operations — driving vegetable yield optimisation while simultaneously leading marketing
+                        and distribution strategies across the Qatari market.
+                    </p>
+                    <div class="exp-achievement">
+                        <span class="exp-achievement-icon">📈</span>
+                        <p>Developed and executed <strong>sustainable agricultural planning strategies</strong> that
+                            boosted
+                            seasonal output reliability and improved product placement across local markets.</p>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Supervised controlled-environment greenhouse production of tomatoes, cucumbers, and bell
+                            peppers</li>
+                        <li>Monitored key microclimate parameters — temperature, humidity, CO₂, and light intensity — to
+                            ensure peak growth conditions</li>
+                        <li>Created and managed seasonal crop rotation plans and production calendars</li>
+                        <li>Directed product marketing, branding, and commercial advertising of farm output</li>
+                        <li>Managed administrative workflows, procurement processes, and vendor relationships</li>
+                        <li>Coordinated fresh-produce logistics and supply chain from farm gate to retail</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span class="exp-tag">Vegetable Production</span>
+                        <span class="exp-tag">Controlled Environment</span>
+                        <span class="exp-tag">Agribusiness</span>
+                        <span class="exp-tag">Product Marketing</span>
+                        <span class="exp-tag">Supply Chain</span>
+                        <span class="exp-tag">Crop Planning</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 ── Mashatel -->
+            <div class="exp-card">
+                <div class="exp-meta">
+                    <div>
+                        <div class="exp-badge"><span class="exp-badge-dot"></span>Foundation Role</div>
+                        <div class="exp-company">Mashatel Gulf Agricultural Co.</div>
+                        <div class="exp-location">📍 Sudan</div>
+                    </div>
+                    <div class="exp-type-tag">Full-Time · On-Site</div>
+                    <div class="exp-period">Post-Graduation<br />— 2021</div>
+                </div>
+                <div class="exp-body">
+                    <div class="exp-role">Agricultural Technician</div>
+                    <p class="exp-summary">
+                        Built core expertise in field and protected agriculture, focusing on irrigation system
+                        design, soil diagnostics, and precision crop inputs management across vegetable
+                        production operations throughout Sudan.
+                    </p>
+                    <ul class="exp-bullets">
+                        <li>Managed full-cycle vegetable farm operations from land preparation through to harvest</li>
+                        <li>Designed and installed gravity-fed and pressurised drip irrigation systems for field crops
+                        </li>
+                        <li>Conducted routine soil health assessments: pH, EC, nutrient profiling, and moisture mapping
+                        </li>
+                        <li>Applied precision fertilisation programmes based on soil analysis and growth-stage
+                            requirements</li>
+                        <li>Implemented chemical and biological pest control protocols across all production areas</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span class="exp-tag">Soil Science</span>
+                        <span class="exp-tag">Drip Irrigation</span>
+                        <span class="exp-tag">Fertigation</span>
+                        <span class="exp-tag">Field Crops</span>
+                        <span class="exp-tag">Pest Control</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 ── Al-Zohar -->
+            <div class="exp-card">
+                <div class="exp-meta">
+                    <div>
+                        <div class="exp-badge"><span class="exp-badge-dot"></span>First Role</div>
+                        <div class="exp-company">Al-Zohar Company</div>
+                        <div class="exp-location">📍 Sudan</div>
+                    </div>
+                    <div class="exp-type-tag">Full-Time · On-Site</div>
+                    <div class="exp-period">2016<br />— Early Career</div>
+                </div>
+                <div class="exp-body">
+                    <div class="exp-role">Agricultural Specialist</div>
+                    <p class="exp-summary">
+                        Combined applied agronomic research with commercial operations — investigating yield
+                        improvement strategies for protected-environment vegetables while managing product
+                        distribution and customer sales networks across Sudan.
+                    </p>
+                    <ul class="exp-bullets">
+                        <li>Conducted applied research on optimising vegetable yields under protected cultivation
+                            conditions</li>
+                        <li>Trialled new crop varieties and growing media to improve output quality and disease
+                            resistance</li>
+                        <li>Documented and analysed experimental results to inform production best practices</li>
+                        <li>Managed end-to-end product distribution: packaging, logistics, and customer delivery</li>
+                        <li>Built and maintained relationships with wholesale buyers and retail clients</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span class="exp-tag">R&amp;D</span>
+                        <span class="exp-tag">Protected Cultivation</span>
+                        <span class="exp-tag">Yield Optimisation</span>
+                        <span class="exp-tag">Distribution</span>
+                        <span class="exp-tag">Sales</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SKILLS ── -->
+    <section id="skills">
+        <div class="reveal" style="text-align:center;margin-bottom:1rem">
+            <div class="section-label" style="justify-content:center">Expertise</div>
+            <h2 class="section-heading">Core <em>Skills</em></h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">🌿</div>
+                <h3>Greenhouse Farming</h3>
+                <div class="skill-tags">
+                    <span class="tag">Vegetable Production</span><span class="tag">Tomato</span>
+                    <span class="tag">Cucumber</span><span class="tag">Bell Pepper</span>
+                    <span class="tag">Protected Agriculture</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">💧</div>
+                <h3>Irrigation &amp; Hydroponics</h3>
+                <div class="skill-tags">
+                    <span class="tag">Hydroponic Systems</span><span class="tag">Drip Irrigation</span>
+                    <span class="tag">Fertigation</span><span class="tag">System Design</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🔬</div>
+                <h3>Agronomy &amp; Soil Science</h3>
+                <div class="skill-tags">
+                    <span class="tag">Soil Health Monitoring</span><span class="tag">Fertiliser Optimisation</span>
+                    <span class="tag">IPM</span><span class="tag">Crop Planning</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">📊</div>
+                <h3>Software &amp; Data</h3>
+                <div class="skill-tags">
+                    <span class="tag">Microsoft Excel</span><span class="tag">ERP Systems</span>
+                    <span class="tag">Agricultural Data Analysis</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">📣</div>
+                <h3>Agribusiness &amp; Marketing</h3>
+                <div class="skill-tags">
+                    <span class="tag">Product Marketing</span><span class="tag">Distribution</span>
+                    <span class="tag">Strategic Planning</span><span class="tag">Administration</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🤝</div>
+                <h3>Leadership &amp; Soft Skills</h3>
+                <div class="skill-tags">
+                    <span class="tag">Team Leadership</span><span class="tag">Problem-Solving</span>
+                    <span class="tag">Adaptability</span><span class="tag">Communication</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CERTIFICATIONS ── -->
+    <section id="certifications">
+        <div class="reveal">
+            <div class="section-label">Training &amp; Education</div>
+            <h2 class="section-heading">Certifications &amp;<br /><em>Qualifications</em></h2>
+        </div>
+        <div class="cert-grid">
+            <div class="cert-card reveal">
+                <h4>Greenhouse Agriculture Operations Training</h4>
+                <span>Sudan · Technical Certificate</span>
+            </div>
+            <div class="cert-card reveal">
+                <h4>Advanced Irrigation &amp; Hydroponic Systems Course</h4>
+                <span>Sudan · Technical Certificate</span>
+            </div>
+            <div class="cert-card reveal">
+                <h4>B.Sc. Agricultural Engineering</h4>
+                <span>Sennar University, Sudan · 2011–2016</span>
+            </div>
+            <div class="cert-card reveal">
+                <h4>Valid Qatar / GCC Driving License</h4>
+                <span>Qatar Road Authority · Active</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section id="contact">
+        <div class="reveal">
+            <div class="section-label" style="justify-content:center">Let's Connect</div>
+            <h2 class="contact-heading">Get In<br /><em>Touch</em></h2>
+            <p
+                style="font-size:.91rem;color:var(--sand);font-weight:300;max-width:420px;margin:0 auto;line-height:1.85;">
+                Open to agribusiness and agricultural engineering opportunities across the Gulf region. Ready for
+                immediate placement.
+            </p>
+            <div class="contact-links">
+                <a class="contact-link" href="mailto:Ahmedhamdalneel80@gmail.com">
+                    <div class="icon-wrap">✉️</div>
+                    <small>Email</small>
+                    <p>Ahmedhamdalneel80@gmail.com</p>
+                </a>
+                <a class="contact-link" href="tel:+97466914384">
+                    <div class="icon-wrap">📞</div>
+                    <small>Phone</small>
+                    <p>+974 669 14384</p>
+                </a>
+                <div class="contact-link">
+                    <div class="icon-wrap">📍</div>
+                    <small>Location</small>
+                    <p>Madinat Alshamal, Qatar</p>
+                </div>
+            </div>
+            <div style="margin-top:3rem">
+                <button class="btn-primary" onclick="downloadCV()"><span>⬇ Download Full CV</span></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+        <span>© 2026 Ahmed Hamdalneel Mohamed Ahmed</span>
+        <span>Agricultural Engineer · Qatar</span>
+    </footer>
+
+    <!-- ── BACK TO TOP ── -->
+    <button id="back-to-top" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
